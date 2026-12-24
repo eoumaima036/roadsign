@@ -1,0 +1,10 @@
+torch==2.11.0
+torchvision
+ultralytics==8.4.254
+torchmetrics
+numpy
+pandas
+opencv-python
+scikit-learn
+matplotlib
+pytest
