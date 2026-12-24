@@ -67,6 +67,7 @@ def traiter(model, reclasseur, chemin, args, cfg):
     img = cv2.imread(str(chemin))
     if reclasseur is not None:
         sortie = reclasseur(img, sortie)
+        sortie = P.dedoublonner(sortie, args.nms_iou)
     annot = P.annoter(img, sortie['detections'])
     base = Path(chemin).stem
     args.out.mkdir(parents=True, exist_ok=True)

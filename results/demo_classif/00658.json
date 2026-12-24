@@ -1,0 +1,11 @@
+{
+  "image": "00658.jpg",
+  "width": 1360,
+  "height": 800,
+  "detections": [],
+  "indicateur_metier": {
+    "nb_panneaux": 0,
+    "limite_vitesse_kmh": null,
+    "alerte_stop_ou_cedez": false
+  }
+}

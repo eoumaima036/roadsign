@@ -75,6 +75,20 @@ def recalculer_indicateur(sortie):
     return sortie
 
 
+def dedoublonner(sortie, nms_iou=NMS_IOU):
+    """Second NMS par classe, à appliquer APRÈS une reclassification.
+
+    Le NMS du détecteur ne compare que des boîtes de même classe prédite. Deux boîtes presque
+    identiques mais de classes différentes (ex. 23 et 30) survivent donc, puis le classifieur
+    peut leur donner la même classe : on retire alors le doublon (le meilleur score gagne).
+    """
+    dets = sortie["detections"]
+    keep = nms_par_classe([d["box_xyxy"] for d in dets], [d["score"] for d in dets],
+                          [d["class_id"] for d in dets], nms_iou)
+    sortie["detections"] = [dets[i] for i in keep]
+    return recalculer_indicateur(sortie)
+
+
 def charger_detecteur(weights):
     from ultralytics import YOLO  # import tardif : seulement si on détecte vraiment
     return YOLO(weights)

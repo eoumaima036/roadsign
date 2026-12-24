@@ -1,0 +1,50 @@
+{
+  "image": "00615.jpg",
+  "width": 1360,
+  "height": 800,
+  "detections": [
+    {
+      "class_id": 18,
+      "class_name": "Danger général",
+      "score": 0.1719,
+      "box_xyxy": [
+        879.9,
+        528.8,
+        925.2,
+        570.8
+      ],
+      "box_yolo": [
+        0.663633,
+        0.687306,
+        0.033257,
+        0.052513
+      ],
+      "class_id_detecteur": 18,
+      "score_classif": 0.9999
+    },
+    {
+      "class_id": 8,
+      "class_name": "Limite 120",
+      "score": 0.1463,
+      "box_xyxy": [
+        385.8,
+        572.4,
+        414.3,
+        600.6
+      ],
+      "box_yolo": [
+        0.294161,
+        0.733181,
+        0.020903,
+        0.035248
+      ],
+      "class_id_detecteur": 8,
+      "score_classif": 0.9999
+    }
+  ],
+  "indicateur_metier": {
+    "nb_panneaux": 2,
+    "limite_vitesse_kmh": 120,
+    "alerte_stop_ou_cedez": false
+  }
+}

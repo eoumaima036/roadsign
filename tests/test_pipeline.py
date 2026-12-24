@@ -82,3 +82,27 @@ def test_demo_de_bout_en_bout(tmp_path):
     assert json.loads((tmp_path / "out" / "00650.json").read_text(encoding="utf-8")) == s
     annot = cv2.imread(str(tmp_path / "out" / "00650_annotee.jpg"))
     assert annot.shape == img.shape and (annot != img).any()      # des boîtes ont été dessinées
+
+
+def _sortie(dets):
+    return {"image": "x.jpg", "width": 1360, "height": 800, "detections": dets,
+            "indicateur_metier": {}}
+
+def _det(cid, score, box):
+    return {"class_id": cid, "class_name": P.NOMS[cid], "score": score, "box_xyxy": box}
+
+
+def test_dedoublonner_apres_reclassification():
+    # même panneau vu deux fois, le classifieur a donné la même classe (30) aux deux boîtes
+    s = _sortie([_det(30, 0.38, [366.6, 478.1, 437.2, 545.5]),
+                 _det(30, 0.14, [365.4, 480.7, 439.1, 546.1])])
+    s = P.dedoublonner(s, 0.5)
+    assert len(s["detections"]) == 1 and s["detections"][0]["score"] == 0.38
+    assert s["indicateur_metier"]["nb_panneaux"] == 1
+
+
+def test_dedoublonner_garde_les_classes_differentes_et_les_panneaux_distincts():
+    s = _sortie([_det(3, 0.4, [0, 0, 20, 20]), _det(4, 0.3, [0, 0, 20, 20]),
+                 _det(3, 0.2, [300, 300, 320, 320])])
+    s = P.dedoublonner(s, 0.5)
+    assert len(s["detections"]) == 3

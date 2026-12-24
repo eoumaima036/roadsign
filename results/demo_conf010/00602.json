@@ -1,0 +1,50 @@
+{
+  "image": "00602.jpg",
+  "width": 1360,
+  "height": 800,
+  "detections": [
+    {
+      "class_id": 8,
+      "class_name": "Limite 120",
+      "score": 0.154,
+      "box_xyxy": [
+        442.5,
+        542.4,
+        474.4,
+        574.6
+      ],
+      "box_yolo": [
+        0.337084,
+        0.698129,
+        0.023425,
+        0.040356
+      ],
+      "class_id_detecteur": 7,
+      "score_classif": 0.9999
+    },
+    {
+      "class_id": 8,
+      "class_name": "Limite 120",
+      "score": 0.1141,
+      "box_xyxy": [
+        1268.5,
+        553.8,
+        1299.5,
+        585.3
+      ],
+      "box_yolo": [
+        0.944111,
+        0.711933,
+        0.022757,
+        0.039284
+      ],
+      "class_id_detecteur": 8,
+      "score_classif": 1.0
+    }
+  ],
+  "indicateur_metier": {
+    "nb_panneaux": 2,
+    "limite_vitesse_kmh": 120,
+    "alerte_stop_ou_cedez": false
+  }
+}

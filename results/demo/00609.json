@@ -1,0 +1,29 @@
+{
+  "image": "00609.jpg",
+  "width": 1360,
+  "height": 800,
+  "detections": [
+    {
+      "class_id": 3,
+      "class_name": "Limite 60",
+      "score": 0.3676,
+      "box_xyxy": [
+        310.0,
+        511.5,
+        343.0,
+        544.8
+      ],
+      "box_yolo": [
+        0.240063,
+        0.660175,
+        0.024277,
+        0.041697
+      ]
+    }
+  ],
+  "indicateur_metier": {
+    "nb_panneaux": 1,
+    "limite_vitesse_kmh": 60,
+    "alerte_stop_ou_cedez": false
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "image": "00605.jpg",
+  "width": 1360,
+  "height": 800,
+  "detections": [
+    {
+      "class_id": 4,
+      "class_name": "Limite 70",
+      "score": 0.401,
+      "box_xyxy": [
+        846.3,
+        498.6,
+        880.9,
+        534.5
+      ],
+      "box_yolo": [
+        0.635002,
+        0.645674,
+        0.025464,
+        0.044834
+      ],
+      "class_id_detecteur": 2,
+      "score_classif": 1.0
+    }
+  ],
+  "indicateur_metier": {
+    "nb_panneaux": 1,
+    "limite_vitesse_kmh": 70,
+    "alerte_stop_ou_cedez": false
+  }
+}

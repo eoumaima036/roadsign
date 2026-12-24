@@ -1,0 +1,29 @@
+{
+  "image": "00604.jpg",
+  "width": 1360,
+  "height": 800,
+  "detections": [
+    {
+      "class_id": 23,
+      "class_name": "Route glissante",
+      "score": 0.3849,
+      "box_xyxy": [
+        366.6,
+        478.1,
+        437.2,
+        545.5
+      ],
+      "box_yolo": [
+        0.295506,
+        0.639757,
+        0.051871,
+        0.084353
+      ]
+    }
+  ],
+  "indicateur_metier": {
+    "nb_panneaux": 1,
+    "limite_vitesse_kmh": null,
+    "alerte_stop_ou_cedez": false
+  }
+}

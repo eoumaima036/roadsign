@@ -1,0 +1,31 @@
+{
+  "image": "00606.jpg",
+  "width": 1360,
+  "height": 800,
+  "detections": [
+    {
+      "class_id": 42,
+      "class_name": "Fin interdiction de dépasser (>3.5t)",
+      "score": 0.1401,
+      "box_xyxy": [
+        853.9,
+        501.9,
+        887.1,
+        534.6
+      ],
+      "box_yolo": [
+        0.640081,
+        0.647819,
+        0.024364,
+        0.040793
+      ],
+      "class_id_detecteur": 42,
+      "score_classif": 0.9999
+    }
+  ],
+  "indicateur_metier": {
+    "nb_panneaux": 1,
+    "limite_vitesse_kmh": null,
+    "alerte_stop_ou_cedez": false
+  }
+}
