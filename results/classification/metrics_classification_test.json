@@ -1,0 +1,16 @@
+{
+  "cnn": {
+    "accuracy": 0.9507,
+    "f1_macro": 0.9187,
+    "precision_macro": 0.9316,
+    "rappel_macro": 0.918,
+    "n_images": 12630
+  },
+  "resnet18": {
+    "accuracy": 0.9746,
+    "f1_macro": 0.9541,
+    "precision_macro": 0.9674,
+    "rappel_macro": 0.9481,
+    "n_images": 12630
+  }
+}
