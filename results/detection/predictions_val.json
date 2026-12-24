@@ -1,0 +1,2853 @@
+[
+  {
+    "image": "00110.jpg",
+    "width": 1360,
+    "height": 800,
+    "detections": [
+      {
+        "class_id": 3,
+        "class_name": "Limite 60",
+        "score": 0.3085,
+        "box_xyxy": [
+          930.5,
+          489.0,
+          953.5,
+          513.2
+        ],
+        "box_yolo": [
+          0.692673,
+          0.62637,
+          0.016896,
+          0.030198
+        ]
+      }
+    ],
+    "indicateur_metier": {
+      "nb_panneaux": 1,
+      "limite_vitesse_kmh": 60,
+      "alerte_stop_ou_cedez": false
+    }
+  },
+  {
+    "image": "00419.jpg",
+    "width": 1360,
+    "height": 800,
+    "detections": [
+      {
+        "class_id": 7,
+        "class_name": "Limite 100",
+        "score": 0.8649,
+        "box_xyxy": [
+          978.8,
+          489.1,
+          1025.1,
+          536.4
+        ],
+        "box_yolo": [
+          0.736732,
+          0.640914,
+          0.034068,
+          0.059119
+        ]
+      }
+    ],
+    "indicateur_metier": {
+      "nb_panneaux": 1,
+      "limite_vitesse_kmh": 100,
+      "alerte_stop_ou_cedez": false
+    }
+  },
+  {
+    "image": "00565.jpg",
+    "width": 1360,
+    "height": 800,
+    "detections": [
+      {
+        "class_id": 12,
+        "class_name": "Route prioritaire",
+        "score": 0.42,
+        "box_xyxy": [
+          731.3,
+          336.0,
+          761.8,
+          368.1
+        ],
+        "box_yolo": [
+          0.548966,
+          0.440105,
+          0.022423,
+          0.040116
+        ]
+      }
+    ],
+    "indicateur_metier": {
+      "nb_panneaux": 1,
+      "limite_vitesse_kmh": null,
+      "alerte_stop_ou_cedez": false
+    }
+  },
+  {
+    "image": "00077.jpg",
+    "width": 1360,
+    "height": 800,
+    "detections": [],
+    "indicateur_metier": {
+      "nb_panneaux": 0,
+      "limite_vitesse_kmh": null,
+      "alerte_stop_ou_cedez": false
+    }
+  },
+  {
+    "image": "00181.jpg",
+    "width": 1360,
+    "height": 800,
+    "detections": [],
+    "indicateur_metier": {
+      "nb_panneaux": 0,
+      "limite_vitesse_kmh": null,
+      "alerte_stop_ou_cedez": false
+    }
+  },
+  {
+    "image": "00284.jpg",
+    "width": 1360,
+    "height": 800,
+    "detections": [
+      {
+        "class_id": 12,
+        "class_name": "Route prioritaire",
+        "score": 0.7882,
+        "box_xyxy": [
+          978.9,
+          269.7,
+          1058.9,
+          347.0
+        ],
+        "box_yolo": [
+          0.749198,
+          0.385432,
+          0.058834,
+          0.096694
+        ]
+      }
+    ],
+    "indicateur_metier": {
+      "nb_panneaux": 1,
+      "limite_vitesse_kmh": null,
+      "alerte_stop_ou_cedez": false
+    }
+  },
+  {
+    "image": "00010.jpg",
+    "width": 1360,
+    "height": 800,
+    "detections": [
+      {
+        "class_id": 12,
+        "class_name": "Route prioritaire",
+        "score": 0.4222,
+        "box_xyxy": [
+          1192.7,
+          357.3,
+          1270.3,
+          436.0
+        ],
+        "box_yolo": [
+          0.905508,
+          0.495812,
+          0.057111,
+          0.098438
+        ]
+      }
+    ],
+    "indicateur_metier": {
+      "nb_panneaux": 1,
+      "limite_vitesse_kmh": null,
+      "alerte_stop_ou_cedez": false
+    }
+  },
+  {
+    "image": "00469.jpg",
+    "width": 1360,
+    "height": 800,
+    "detections": [],
+    "indicateur_metier": {
+      "nb_panneaux": 0,
+      "limite_vitesse_kmh": null,
+      "alerte_stop_ou_cedez": false
+    }
+  },
+  {
+    "image": "00078.jpg",
+    "width": 1360,
+    "height": 800,
+    "detections": [
+      {
+        "class_id": 13,
+        "class_name": "Cédez le passage",
+        "score": 0.9248,
+        "box_xyxy": [
+          800.6,
+          462.5,
+          820.0,
+          478.2
+        ],
+        "box_yolo": [
+          0.595814,
+          0.58792,
+          0.014227,
+          0.0196
+        ]
+      }
+    ],
+    "indicateur_metier": {
+      "nb_panneaux": 1,
+      "limite_vitesse_kmh": null,
+      "alerte_stop_ou_cedez": true
+    }
+  },
+  {
+    "image": "00349.jpg",
+    "width": 1360,
+    "height": 800,
+    "detections": [
+      {
+        "class_id": 10,
+        "class_name": "Interdit de dépasser (>3.5t)",
+        "score": 0.9677,
+        "box_xyxy": [
+          1243.0,
+          464.6,
+          1313.1,
+          535.4
+        ],
+        "box_yolo": [
+          0.939751,
+          0.625042,
+          0.051551,
+          0.088486
+        ]
+      },
+      {
+        "class_id": 10,
+        "class_name": "Interdit de dépasser (>3.5t)",
+        "score": 0.4752,
+        "box_xyxy": [
+          51.4,
+          453.2,
+          114.1,
+          514.3
+        ],
+        "box_yolo": [
+          0.060863,
+          0.604696,
+          0.046102,
+          0.076383
+        ]
+      }
+    ],
+    "indicateur_metier": {
+      "nb_panneaux": 2,
+      "limite_vitesse_kmh": null,
+      "alerte_stop_ou_cedez": false
+    }
+  },
+  {
+    "image": "00055.jpg",
+    "width": 1360,
+    "height": 800,
+    "detections": [
+      {
+        "class_id": 18,
+        "class_name": "Danger général",
+        "score": 0.3219,
+        "box_xyxy": [
+          701.2,
+          412.7,
+          748.2,
+          455.9
+        ],
+        "box_yolo": [
+          0.532881,
+          0.54287,
+          0.034534,
+          0.053991
+        ]
+      },
+      {
+        "class_id": 25,
+        "class_name": "Travaux",
+        "score": 0.2657,
+        "box_xyxy": [
+          701.5,
+          412.4,
+          748.6,
+          455.8
+        ],
+        "box_yolo": [
+          0.533142,
+          0.542615,
+          0.03461,
+          0.054156
+        ]
+      }
+    ],
+    "indicateur_metier": {
+      "nb_panneaux": 2,
+      "limite_vitesse_kmh": null,
+      "alerte_stop_ou_cedez": false
+    }
+  },
+  {
+    "image": "00118.jpg",
+    "width": 1360,
+    "height": 800,
+    "detections": [
+      {
+        "class_id": 38,
+        "class_name": "Garder la droite",
+        "score": 0.9841,
+        "box_xyxy": [
+          229.0,
+          504.9,
+          285.1,
+          564.0
+        ],
+        "box_yolo": [
+          0.188997,
+          0.668108,
+          0.04121,
+          0.073898
+        ]
+      }
+    ],
+    "indicateur_metier": {
+      "nb_panneaux": 1,
+      "limite_vitesse_kmh": null,
+      "alerte_stop_ou_cedez": false
+    }
+  },
+  {
+    "image": "00109.jpg",
+    "width": 1360,
+    "height": 800,
+    "detections": [],
+    "indicateur_metier": {
+      "nb_panneaux": 0,
+      "limite_vitesse_kmh": null,
+      "alerte_stop_ou_cedez": false
+    }
+  },
+  {
+    "image": "00588.jpg",
+    "width": 1360,
+    "height": 800,
+    "detections": [],
+    "indicateur_metier": {
+      "nb_panneaux": 0,
+      "limite_vitesse_kmh": null,
+      "alerte_stop_ou_cedez": false
+    }
+  },
+  {
+    "image": "00369.jpg",
+    "width": 1360,
+    "height": 800,
+    "detections": [],
+    "indicateur_metier": {
+      "nb_panneaux": 0,
+      "limite_vitesse_kmh": null,
+      "alerte_stop_ou_cedez": false
+    }
+  },
+  {
+    "image": "00234.jpg",
+    "width": 1360,
+    "height": 800,
+    "detections": [
+      {
+        "class_id": 1,
+        "class_name": "Limite 30",
+        "score": 0.5297,
+        "box_xyxy": [
+          1051.5,
+          273.2,
+          1117.2,
+          338.1
+        ],
+        "box_yolo": [
+          0.797338,
+          0.382104,
+          0.048337,
+          0.081124
+        ]
+      }
+    ],
+    "indicateur_metier": {
+      "nb_panneaux": 1,
+      "limite_vitesse_kmh": 30,
+      "alerte_stop_ou_cedez": false
+    }
+  },
+  {
+    "image": "00030.jpg",
+    "width": 1360,
+    "height": 800,
+    "detections": [
+      {
+        "class_id": 38,
+        "class_name": "Garder la droite",
+        "score": 0.9066,
+        "box_xyxy": [
+          394.1,
+          511.4,
+          418.6,
+          537.8
+        ],
+        "box_yolo": [
+          0.298762,
+          0.655782,
+          0.018033,
+          0.032968
+        ]
+      }
+    ],
+    "indicateur_metier": {
+      "nb_panneaux": 1,
+      "limite_vitesse_kmh": null,
+      "alerte_stop_ou_cedez": false
+    }
+  },
+  {
+    "image": "00212.jpg",
+    "width": 1360,
+    "height": 800,
+    "detections": [
+      {
+        "class_id": 12,
+        "class_name": "Route prioritaire",
+        "score": 0.9581,
+        "box_xyxy": [
+          722.2,
+          379.6,
+          746.8,
+          409.5
+        ],
+        "box_yolo": [
+          0.54006,
+          0.49319,
+          0.018102,
+          0.037294
+        ]
+      }
+    ],
+    "indicateur_metier": {
+      "nb_panneaux": 1,
+      "limite_vitesse_kmh": null,
+      "alerte_stop_ou_cedez": false
+    }
+  },
+  {
+    "image": "00184.jpg",
+    "width": 1360,
+    "height": 800,
+    "detections": [
+      {
+        "class_id": 1,
+        "class_name": "Limite 30",
+        "score": 0.8551,
+        "box_xyxy": [
+          789.4,
+          272.5,
+          850.0,
+          333.1
+        ],
+        "box_yolo": [
+          0.602726,
+          0.378509,
+          0.044539,
+          0.075849
+        ]
+      }
+    ],
+    "indicateur_metier": {
+      "nb_panneaux": 1,
+      "limite_vitesse_kmh": 30,
+      "alerte_stop_ou_cedez": false
+    }
+  },
+  {
+    "image": "00086.jpg",
+    "width": 1360,
+    "height": 800,
+    "detections": [
+      {
+        "class_id": 12,
+        "class_name": "Route prioritaire",
+        "score": 0.9922,
+        "box_xyxy": [
+          943.4,
+          300.6,
+          1005.1,
+          357.5
+        ],
+        "box_yolo": [
+          0.716369,
+          0.411333,
+          0.045323,
+          0.071062
+        ]
+      }
+    ],
+    "indicateur_metier": {
+      "nb_panneaux": 1,
+      "limite_vitesse_kmh": null,
+      "alerte_stop_ou_cedez": false
+    }
+  },
+  {
+    "image": "00002.jpg",
+    "width": 1360,
+    "height": 800,
+    "detections": [],
+    "indicateur_metier": {
+      "nb_panneaux": 0,
+      "limite_vitesse_kmh": null,
+      "alerte_stop_ou_cedez": false
+    }
+  },
+  {
+    "image": "00587.jpg",
+    "width": 1360,
+    "height": 800,
+    "detections": [],
+    "indicateur_metier": {
+      "nb_panneaux": 0,
+      "limite_vitesse_kmh": null,
+      "alerte_stop_ou_cedez": false
+    }
+  },
+  {
+    "image": "00535.jpg",
+    "width": 1360,
+    "height": 800,
+    "detections": [],
+    "indicateur_metier": {
+      "nb_panneaux": 0,
+      "limite_vitesse_kmh": null,
+      "alerte_stop_ou_cedez": false
+    }
+  },
+  {
+    "image": "00596.jpg",
+    "width": 1360,
+    "height": 800,
+    "detections": [],
+    "indicateur_metier": {
+      "nb_panneaux": 0,
+      "limite_vitesse_kmh": null,
+      "alerte_stop_ou_cedez": false
+    }
+  },
+  {
+    "image": "00368.jpg",
+    "width": 1360,
+    "height": 800,
+    "detections": [
+      {
+        "class_id": 10,
+        "class_name": "Interdit de dépasser (>3.5t)",
+        "score": 0.8177,
+        "box_xyxy": [
+          378.5,
+          509.2,
+          430.2,
+          560.5
+        ],
+        "box_yolo": [
+          0.297309,
+          0.668591,
+          0.03803,
+          0.064122
+        ]
+      }
+    ],
+    "indicateur_metier": {
+      "nb_panneaux": 1,
+      "limite_vitesse_kmh": null,
+      "alerte_stop_ou_cedez": false
+    }
+  },
+  {
+    "image": "00539.jpg",
+    "width": 1360,
+    "height": 800,
+    "detections": [],
+    "indicateur_metier": {
+      "nb_panneaux": 0,
+      "limite_vitesse_kmh": null,
+      "alerte_stop_ou_cedez": false
+    }
+  },
+  {
+    "image": "00072.jpg",
+    "width": 1360,
+    "height": 800,
+    "detections": [
+      {
+        "class_id": 2,
+        "class_name": "Limite 50",
+        "score": 0.4045,
+        "box_xyxy": [
+          836.9,
+          457.0,
+          857.2,
+          476.9
+        ],
+        "box_yolo": [
+          0.622839,
+          0.583726,
+          0.014871,
+          0.024912
+        ]
+      }
+    ],
+    "indicateur_metier": {
+      "nb_panneaux": 1,
+      "limite_vitesse_kmh": 50,
+      "alerte_stop_ou_cedez": false
+    }
+  },
+  {
+    "image": "00135.jpg",
+    "width": 1360,
+    "height": 800,
+    "detections": [
+      {
+        "class_id": 1,
+        "class_name": "Limite 30",
+        "score": 0.8154,
+        "box_xyxy": [
+          718.0,
+          296.9,
+          777.4,
+          356.8
+        ],
+        "box_yolo": [
+          0.549767,
+          0.408542,
+          0.043649,
+          0.074889
+        ]
+      }
+    ],
+    "indicateur_metier": {
+      "nb_panneaux": 1,
+      "limite_vitesse_kmh": 30,
+      "alerte_stop_ou_cedez": false
+    }
+  },
+  {
+    "image": "00556.jpg",
+    "width": 1360,
+    "height": 800,
+    "detections": [
+      {
+        "class_id": 38,
+        "class_name": "Garder la droite",
+        "score": 0.933,
+        "box_xyxy": [
+          1194.6,
+          499.2,
+          1252.0,
+          556.1
+        ],
+        "box_yolo": [
+          0.89951,
+          0.659542,
+          0.0422,
+          0.071136
+        ]
+      }
+    ],
+    "indicateur_metier": {
+      "nb_panneaux": 1,
+      "limite_vitesse_kmh": null,
+      "alerte_stop_ou_cedez": false
+    }
+  },
+  {
+    "image": "00437.jpg",
+    "width": 1360,
+    "height": 800,
+    "detections": [],
+    "indicateur_metier": {
+      "nb_panneaux": 0,
+      "limite_vitesse_kmh": null,
+      "alerte_stop_ou_cedez": false
+    }
+  },
+  {
+    "image": "00595.jpg",
+    "width": 1360,
+    "height": 800,
+    "detections": [],
+    "indicateur_metier": {
+      "nb_panneaux": 0,
+      "limite_vitesse_kmh": null,
+      "alerte_stop_ou_cedez": false
+    }
+  },
+  {
+    "image": "00163.jpg",
+    "width": 1360,
+    "height": 800,
+    "detections": [
+      {
+        "class_id": 38,
+        "class_name": "Garder la droite",
+        "score": 0.6741,
+        "box_xyxy": [
+          752.4,
+          472.8,
+          824.4,
+          543.0
+        ],
+        "box_yolo": [
+          0.579676,
+          0.634887,
+          0.052931,
+          0.08766
+        ]
+      }
+    ],
+    "indicateur_metier": {
+      "nb_panneaux": 1,
+      "limite_vitesse_kmh": null,
+      "alerte_stop_ou_cedez": false
+    }
+  },
+  {
+    "image": "00082.jpg",
+    "width": 1360,
+    "height": 800,
+    "detections": [
+      {
+        "class_id": 38,
+        "class_name": "Garder la droite",
+        "score": 0.7633,
+        "box_xyxy": [
+          246.5,
+          491.1,
+          327.9,
+          579.9
+        ],
+        "box_yolo": [
+          0.211162,
+          0.669335,
+          0.059823,
+          0.11104
+        ]
+      }
+    ],
+    "indicateur_metier": {
+      "nb_panneaux": 1,
+      "limite_vitesse_kmh": null,
+      "alerte_stop_ou_cedez": false
+    }
+  },
+  {
+    "image": "00257.jpg",
+    "width": 1360,
+    "height": 800,
+    "detections": [],
+    "indicateur_metier": {
+      "nb_panneaux": 0,
+      "limite_vitesse_kmh": null,
+      "alerte_stop_ou_cedez": false
+    }
+  },
+  {
+    "image": "00192.jpg",
+    "width": 1360,
+    "height": 800,
+    "detections": [
+      {
+        "class_id": 12,
+        "class_name": "Route prioritaire",
+        "score": 0.8695,
+        "box_xyxy": [
+          664.6,
+          263.9,
+          735.8,
+          336.6
+        ],
+        "box_yolo": [
+          0.514855,
+          0.37532,
+          0.052395,
+          0.09093
+        ]
+      }
+    ],
+    "indicateur_metier": {
+      "nb_panneaux": 1,
+      "limite_vitesse_kmh": null,
+      "alerte_stop_ou_cedez": false
+    }
+  },
+  {
+    "image": "00453.jpg",
+    "width": 1360,
+    "height": 800,
+    "detections": [
+      {
+        "class_id": 30,
+        "class_name": "Verglas/neige",
+        "score": 0.4945,
+        "box_xyxy": [
+          1214.8,
+          330.9,
+          1295.2,
+          406.0
+        ],
+        "box_yolo": [
+          0.922766,
+          0.460576,
+          0.059116,
+          0.093945
+        ]
+      }
+    ],
+    "indicateur_metier": {
+      "nb_panneaux": 1,
+      "limite_vitesse_kmh": null,
+      "alerte_stop_ou_cedez": false
+    }
+  },
+  {
+    "image": "00132.jpg",
+    "width": 1360,
+    "height": 800,
+    "detections": [
+      {
+        "class_id": 18,
+        "class_name": "Danger général",
+        "score": 0.4255,
+        "box_xyxy": [
+          313.2,
+          306.3,
+          392.9,
+          377.6
+        ],
+        "box_yolo": [
+          0.25961,
+          0.427454,
+          0.058631,
+          0.089149
+        ]
+      }
+    ],
+    "indicateur_metier": {
+      "nb_panneaux": 1,
+      "limite_vitesse_kmh": null,
+      "alerte_stop_ou_cedez": false
+    }
+  },
+  {
+    "image": "00515.jpg",
+    "width": 1360,
+    "height": 800,
+    "detections": [
+      {
+        "class_id": 2,
+        "class_name": "Limite 50",
+        "score": 0.4549,
+        "box_xyxy": [
+          254.8,
+          361.6,
+          333.7,
+          435.8
+        ],
+        "box_yolo": [
+          0.216355,
+          0.498381,
+          0.057995,
+          0.092674
+        ]
+      }
+    ],
+    "indicateur_metier": {
+      "nb_panneaux": 1,
+      "limite_vitesse_kmh": 50,
+      "alerte_stop_ou_cedez": false
+    }
+  },
+  {
+    "image": "00441.jpg",
+    "width": 1360,
+    "height": 800,
+    "detections": [
+      {
+        "class_id": 8,
+        "class_name": "Limite 120",
+        "score": 0.3379,
+        "box_xyxy": [
+          1063.4,
+          531.1,
+          1111.2,
+          578.5
+        ],
+        "box_yolo": [
+          0.799501,
+          0.69351,
+          0.03517,
+          0.059233
+        ]
+      }
+    ],
+    "indicateur_metier": {
+      "nb_panneaux": 1,
+      "limite_vitesse_kmh": 120,
+      "alerte_stop_ou_cedez": false
+    }
+  },
+  {
+    "image": "00275.jpg",
+    "width": 1360,
+    "height": 800,
+    "detections": [],
+    "indicateur_metier": {
+      "nb_panneaux": 0,
+      "limite_vitesse_kmh": null,
+      "alerte_stop_ou_cedez": false
+    }
+  },
+  {
+    "image": "00364.jpg",
+    "width": 1360,
+    "height": 800,
+    "detections": [],
+    "indicateur_metier": {
+      "nb_panneaux": 0,
+      "limite_vitesse_kmh": null,
+      "alerte_stop_ou_cedez": false
+    }
+  },
+  {
+    "image": "00029.jpg",
+    "width": 1360,
+    "height": 800,
+    "detections": [
+      {
+        "class_id": 9,
+        "class_name": "Interdit de dépasser",
+        "score": 0.7849,
+        "box_xyxy": [
+          1092.7,
+          393.9,
+          1132.5,
+          435.0
+        ],
+        "box_yolo": [
+          0.818093,
+          0.5181,
+          0.029316,
+          0.051336
+        ]
+      }
+    ],
+    "indicateur_metier": {
+      "nb_panneaux": 1,
+      "limite_vitesse_kmh": null,
+      "alerte_stop_ou_cedez": false
+    }
+  },
+  {
+    "image": "00506.jpg",
+    "width": 1360,
+    "height": 800,
+    "detections": [],
+    "indicateur_metier": {
+      "nb_panneaux": 0,
+      "limite_vitesse_kmh": null,
+      "alerte_stop_ou_cedez": false
+    }
+  },
+  {
+    "image": "00570.jpg",
+    "width": 1360,
+    "height": 800,
+    "detections": [
+      {
+        "class_id": 2,
+        "class_name": "Limite 50",
+        "score": 0.5382,
+        "box_xyxy": [
+          881.0,
+          415.2,
+          914.6,
+          448.9
+        ],
+        "box_yolo": [
+          0.66014,
+          0.540039,
+          0.024763,
+          0.042092
+        ]
+      }
+    ],
+    "indicateur_metier": {
+      "nb_panneaux": 1,
+      "limite_vitesse_kmh": 50,
+      "alerte_stop_ou_cedez": false
+    }
+  },
+  {
+    "image": "00024.jpg",
+    "width": 1360,
+    "height": 800,
+    "detections": [
+      {
+        "class_id": 13,
+        "class_name": "Cédez le passage",
+        "score": 0.4034,
+        "box_xyxy": [
+          110.2,
+          461.5,
+          144.1,
+          494.3
+        ],
+        "box_yolo": [
+          0.093494,
+          0.597373,
+          0.024879,
+          0.04099
+        ]
+      }
+    ],
+    "indicateur_metier": {
+      "nb_panneaux": 1,
+      "limite_vitesse_kmh": null,
+      "alerte_stop_ou_cedez": true
+    }
+  },
+  {
+    "image": "00182.jpg",
+    "width": 1360,
+    "height": 800,
+    "detections": [],
+    "indicateur_metier": {
+      "nb_panneaux": 0,
+      "limite_vitesse_kmh": null,
+      "alerte_stop_ou_cedez": false
+    }
+  },
+  {
+    "image": "00473.jpg",
+    "width": 1360,
+    "height": 800,
+    "detections": [
+      {
+        "class_id": 10,
+        "class_name": "Interdit de dépasser (>3.5t)",
+        "score": 0.6854,
+        "box_xyxy": [
+          1153.1,
+          505.9,
+          1183.9,
+          538.4
+        ],
+        "box_yolo": [
+          0.859202,
+          0.652672,
+          0.022649,
+          0.040545
+        ]
+      }
+    ],
+    "indicateur_metier": {
+      "nb_panneaux": 1,
+      "limite_vitesse_kmh": null,
+      "alerte_stop_ou_cedez": false
+    }
+  },
+  {
+    "image": "00104.jpg",
+    "width": 1360,
+    "height": 800,
+    "detections": [
+      {
+        "class_id": 13,
+        "class_name": "Cédez le passage",
+        "score": 0.9657,
+        "box_xyxy": [
+          696.3,
+          461.3,
+          730.6,
+          491.5
+        ],
+        "box_yolo": [
+          0.524568,
+          0.595514,
+          0.02521,
+          0.037804
+        ]
+      }
+    ],
+    "indicateur_metier": {
+      "nb_panneaux": 1,
+      "limite_vitesse_kmh": null,
+      "alerte_stop_ou_cedez": true
+    }
+  },
+  {
+    "image": "00063.jpg",
+    "width": 1360,
+    "height": 800,
+    "detections": [],
+    "indicateur_metier": {
+      "nb_panneaux": 0,
+      "limite_vitesse_kmh": null,
+      "alerte_stop_ou_cedez": false
+    }
+  },
+  {
+    "image": "00490.jpg",
+    "width": 1360,
+    "height": 800,
+    "detections": [
+      {
+        "class_id": 38,
+        "class_name": "Garder la droite",
+        "score": 0.9414,
+        "box_xyxy": [
+          643.4,
+          595.9,
+          667.1,
+          619.7
+        ],
+        "box_yolo": [
+          0.481807,
+          0.759719,
+          0.017431,
+          0.029735
+        ]
+      }
+    ],
+    "indicateur_metier": {
+      "nb_panneaux": 1,
+      "limite_vitesse_kmh": null,
+      "alerte_stop_ou_cedez": false
+    }
+  },
+  {
+    "image": "00245.jpg",
+    "width": 1360,
+    "height": 800,
+    "detections": [
+      {
+        "class_id": 10,
+        "class_name": "Interdit de dépasser (>3.5t)",
+        "score": 0.5058,
+        "box_xyxy": [
+          852.9,
+          438.9,
+          872.5,
+          459.8
+        ],
+        "box_yolo": [
+          0.63434,
+          0.561662,
+          0.014456,
+          0.026193
+        ]
+      },
+      {
+        "class_id": 10,
+        "class_name": "Interdit de dépasser (>3.5t)",
+        "score": 0.3086,
+        "box_xyxy": [
+          477.0,
+          441.9,
+          498.8,
+          464.4
+        ],
+        "box_yolo": [
+          0.358723,
+          0.566452,
+          0.016017,
+          0.028109
+        ]
+      }
+    ],
+    "indicateur_metier": {
+      "nb_panneaux": 2,
+      "limite_vitesse_kmh": null,
+      "alerte_stop_ou_cedez": false
+    }
+  },
+  {
+    "image": "00248.jpg",
+    "width": 1360,
+    "height": 800,
+    "detections": [
+      {
+        "class_id": 5,
+        "class_name": "Limite 80",
+        "score": 0.2691,
+        "box_xyxy": [
+          843.4,
+          429.7,
+          870.1,
+          455.9
+        ],
+        "box_yolo": [
+          0.629974,
+          0.553506,
+          0.019597,
+          0.032654
+        ]
+      }
+    ],
+    "indicateur_metier": {
+      "nb_panneaux": 1,
+      "limite_vitesse_kmh": 80,
+      "alerte_stop_ou_cedez": false
+    }
+  },
+  {
+    "image": "00101.jpg",
+    "width": 1360,
+    "height": 800,
+    "detections": [
+      {
+        "class_id": 3,
+        "class_name": "Limite 60",
+        "score": 0.397,
+        "box_xyxy": [
+          835.4,
+          405.0,
+          890.9,
+          459.9
+        ],
+        "box_yolo": [
+          0.634661,
+          0.540574,
+          0.04086,
+          0.068565
+        ]
+      }
+    ],
+    "indicateur_metier": {
+      "nb_panneaux": 1,
+      "limite_vitesse_kmh": 60,
+      "alerte_stop_ou_cedez": false
+    }
+  },
+  {
+    "image": "00555.jpg",
+    "width": 1360,
+    "height": 800,
+    "detections": [],
+    "indicateur_metier": {
+      "nb_panneaux": 0,
+      "limite_vitesse_kmh": null,
+      "alerte_stop_ou_cedez": false
+    }
+  },
+  {
+    "image": "00591.jpg",
+    "width": 1360,
+    "height": 800,
+    "detections": [],
+    "indicateur_metier": {
+      "nb_panneaux": 0,
+      "limite_vitesse_kmh": null,
+      "alerte_stop_ou_cedez": false
+    }
+  },
+  {
+    "image": "00356.jpg",
+    "width": 1360,
+    "height": 800,
+    "detections": [
+      {
+        "class_id": 23,
+        "class_name": "Route glissante",
+        "score": 0.5979,
+        "box_xyxy": [
+          250.1,
+          498.2,
+          310.7,
+          554.6
+        ],
+        "box_yolo": [
+          0.206179,
+          0.657965,
+          0.044621,
+          0.070477
+        ]
+      },
+      {
+        "class_id": 30,
+        "class_name": "Verglas/neige",
+        "score": 0.3264,
+        "box_xyxy": [
+          947.5,
+          519.8,
+          1005.1,
+          572.4
+        ],
+        "box_yolo": [
+          0.717848,
+          0.682603,
+          0.042367,
+          0.065723
+        ]
+      },
+      {
+        "class_id": 30,
+        "class_name": "Verglas/neige",
+        "score": 0.2739,
+        "box_xyxy": [
+          248.8,
+          498.4,
+          311.1,
+          554.1
+        ],
+        "box_yolo": [
+          0.205843,
+          0.657856,
+          0.045791,
+          0.069612
+        ]
+      }
+    ],
+    "indicateur_metier": {
+      "nb_panneaux": 3,
+      "limite_vitesse_kmh": null,
+      "alerte_stop_ou_cedez": false
+    }
+  },
+  {
+    "image": "00209.jpg",
+    "width": 1360,
+    "height": 800,
+    "detections": [
+      {
+        "class_id": 13,
+        "class_name": "Cédez le passage",
+        "score": 0.8281,
+        "box_xyxy": [
+          1097.9,
+          209.8,
+          1183.1,
+          286.5
+        ],
+        "box_yolo": [
+          0.838573,
+          0.310151,
+          0.062658,
+          0.095824
+        ]
+      }
+    ],
+    "indicateur_metier": {
+      "nb_panneaux": 1,
+      "limite_vitesse_kmh": null,
+      "alerte_stop_ou_cedez": true
+    }
+  },
+  {
+    "image": "00165.jpg",
+    "width": 1360,
+    "height": 800,
+    "detections": [],
+    "indicateur_metier": {
+      "nb_panneaux": 0,
+      "limite_vitesse_kmh": null,
+      "alerte_stop_ou_cedez": false
+    }
+  },
+  {
+    "image": "00137.jpg",
+    "width": 1360,
+    "height": 800,
+    "detections": [
+      {
+        "class_id": 11,
+        "class_name": "Priorité à la prochaine intersection",
+        "score": 0.6078,
+        "box_xyxy": [
+          823.7,
+          321.8,
+          891.2,
+          385.0
+        ],
+        "box_yolo": [
+          0.630459,
+          0.441714,
+          0.0496,
+          0.078972
+        ]
+      }
+    ],
+    "indicateur_metier": {
+      "nb_panneaux": 1,
+      "limite_vitesse_kmh": null,
+      "alerte_stop_ou_cedez": false
+    }
+  },
+  {
+    "image": "00195.jpg",
+    "width": 1360,
+    "height": 800,
+    "detections": [
+      {
+        "class_id": 18,
+        "class_name": "Danger général",
+        "score": 0.3392,
+        "box_xyxy": [
+          1038.1,
+          153.6,
+          1157.0,
+          265.3
+        ],
+        "box_yolo": [
+          0.807006,
+          0.261849,
+          0.087461,
+          0.139604
+        ]
+      }
+    ],
+    "indicateur_metier": {
+      "nb_panneaux": 1,
+      "limite_vitesse_kmh": null,
+      "alerte_stop_ou_cedez": false
+    }
+  },
+  {
+    "image": "00076.jpg",
+    "width": 1360,
+    "height": 800,
+    "detections": [
+      {
+        "class_id": 2,
+        "class_name": "Limite 50",
+        "score": 0.9868,
+        "box_xyxy": [
+          789.0,
+          469.2,
+          815.7,
+          496.0
+        ],
+        "box_yolo": [
+          0.589981,
+          0.603211,
+          0.019664,
+          0.033535
+        ]
+      }
+    ],
+    "indicateur_metier": {
+      "nb_panneaux": 1,
+      "limite_vitesse_kmh": 50,
+      "alerte_stop_ou_cedez": false
+    }
+  },
+  {
+    "image": "00176.jpg",
+    "width": 1360,
+    "height": 800,
+    "detections": [
+      {
+        "class_id": 2,
+        "class_name": "Limite 50",
+        "score": 0.4891,
+        "box_xyxy": [
+          850.5,
+          413.6,
+          875.4,
+          438.6
+        ],
+        "box_yolo": [
+          0.634513,
+          0.532628,
+          0.018345,
+          0.031336
+        ]
+      }
+    ],
+    "indicateur_metier": {
+      "nb_panneaux": 1,
+      "limite_vitesse_kmh": 50,
+      "alerte_stop_ou_cedez": false
+    }
+  },
+  {
+    "image": "00329.jpg",
+    "width": 1360,
+    "height": 800,
+    "detections": [],
+    "indicateur_metier": {
+      "nb_panneaux": 0,
+      "limite_vitesse_kmh": null,
+      "alerte_stop_ou_cedez": false
+    }
+  },
+  {
+    "image": "00536.jpg",
+    "width": 1360,
+    "height": 800,
+    "detections": [
+      {
+        "class_id": 17,
+        "class_name": "Sens interdit",
+        "score": 0.5176,
+        "box_xyxy": [
+          26.7,
+          426.3,
+          55.7,
+          456.3
+        ],
+        "box_yolo": [
+          0.030296,
+          0.55164,
+          0.021311,
+          0.037579
+        ]
+      }
+    ],
+    "indicateur_metier": {
+      "nb_panneaux": 1,
+      "limite_vitesse_kmh": null,
+      "alerte_stop_ou_cedez": false
+    }
+  },
+  {
+    "image": "00548.jpg",
+    "width": 1360,
+    "height": 800,
+    "detections": [
+      {
+        "class_id": 14,
+        "class_name": "Stop",
+        "score": 0.2656,
+        "box_xyxy": [
+          775.6,
+          431.9,
+          810.3,
+          468.0
+        ],
+        "box_yolo": [
+          0.583085,
+          0.56245,
+          0.025511,
+          0.045056
+        ]
+      }
+    ],
+    "indicateur_metier": {
+      "nb_panneaux": 1,
+      "limite_vitesse_kmh": null,
+      "alerte_stop_ou_cedez": true
+    }
+  },
+  {
+    "image": "00070.jpg",
+    "width": 1360,
+    "height": 800,
+    "detections": [
+      {
+        "class_id": 30,
+        "class_name": "Verglas/neige",
+        "score": 0.4363,
+        "box_xyxy": [
+          946.7,
+          302.9,
+          1023.8,
+          373.5
+        ],
+        "box_yolo": [
+          0.724464,
+          0.422772,
+          0.056714,
+          0.088267
+        ]
+      }
+    ],
+    "indicateur_metier": {
+      "nb_panneaux": 1,
+      "limite_vitesse_kmh": null,
+      "alerte_stop_ou_cedez": false
+    }
+  },
+  {
+    "image": "00561.jpg",
+    "width": 1360,
+    "height": 800,
+    "detections": [],
+    "indicateur_metier": {
+      "nb_panneaux": 0,
+      "limite_vitesse_kmh": null,
+      "alerte_stop_ou_cedez": false
+    }
+  },
+  {
+    "image": "00589.jpg",
+    "width": 1360,
+    "height": 800,
+    "detections": [],
+    "indicateur_metier": {
+      "nb_panneaux": 0,
+      "limite_vitesse_kmh": null,
+      "alerte_stop_ou_cedez": false
+    }
+  },
+  {
+    "image": "00081.jpg",
+    "width": 1360,
+    "height": 800,
+    "detections": [
+      {
+        "class_id": 13,
+        "class_name": "Cédez le passage",
+        "score": 0.9848,
+        "box_xyxy": [
+          965.6,
+          229.2,
+          1044.5,
+          295.7
+        ],
+        "box_yolo": [
+          0.738981,
+          0.328014,
+          0.057997,
+          0.083114
+        ]
+      }
+    ],
+    "indicateur_metier": {
+      "nb_panneaux": 1,
+      "limite_vitesse_kmh": null,
+      "alerte_stop_ou_cedez": true
+    }
+  },
+  {
+    "image": "00316.jpg",
+    "width": 1360,
+    "height": 800,
+    "detections": [
+      {
+        "class_id": 2,
+        "class_name": "Limite 50",
+        "score": 0.8302,
+        "box_xyxy": [
+          995.9,
+          419.4,
+          1019.5,
+          443.7
+        ],
+        "box_yolo": [
+          0.740925,
+          0.539398,
+          0.017357,
+          0.030371
+        ]
+      },
+      {
+        "class_id": 2,
+        "class_name": "Limite 50",
+        "score": 0.7783,
+        "box_xyxy": [
+          695.9,
+          436.2,
+          718.3,
+          458.3
+        ],
+        "box_yolo": [
+          0.519939,
+          0.559088,
+          0.016494,
+          0.027658
+        ]
+      }
+    ],
+    "indicateur_metier": {
+      "nb_panneaux": 2,
+      "limite_vitesse_kmh": 50,
+      "alerte_stop_ou_cedez": false
+    }
+  },
+  {
+    "image": "00304.jpg",
+    "width": 1360,
+    "height": 800,
+    "detections": [
+      {
+        "class_id": 34,
+        "class_name": "Tourner à gauche",
+        "score": 0.3215,
+        "box_xyxy": [
+          505.0,
+          383.9,
+          552.2,
+          432.3
+        ],
+        "box_yolo": [
+          0.388695,
+          0.510109,
+          0.0347,
+          0.060551
+        ]
+      }
+    ],
+    "indicateur_metier": {
+      "nb_panneaux": 1,
+      "limite_vitesse_kmh": null,
+      "alerte_stop_ou_cedez": false
+    }
+  },
+  {
+    "image": "00006.jpg",
+    "width": 1360,
+    "height": 800,
+    "detections": [
+      {
+        "class_id": 2,
+        "class_name": "Limite 50",
+        "score": 0.9875,
+        "box_xyxy": [
+          925.9,
+          350.9,
+          989.5,
+          413.9
+        ],
+        "box_yolo": [
+          0.704188,
+          0.477971,
+          0.04683,
+          0.078801
+        ]
+      }
+    ],
+    "indicateur_metier": {
+      "nb_panneaux": 1,
+      "limite_vitesse_kmh": 50,
+      "alerte_stop_ou_cedez": false
+    }
+  },
+  {
+    "image": "00423.jpg",
+    "width": 1360,
+    "height": 800,
+    "detections": [
+      {
+        "class_id": 23,
+        "class_name": "Route glissante",
+        "score": 0.286,
+        "box_xyxy": [
+          365.9,
+          470.0,
+          447.8,
+          543.1
+        ],
+        "box_yolo": [
+          0.299135,
+          0.633199,
+          0.060213,
+          0.091325
+        ]
+      }
+    ],
+    "indicateur_metier": {
+      "nb_panneaux": 1,
+      "limite_vitesse_kmh": null,
+      "alerte_stop_ou_cedez": false
+    }
+  },
+  {
+    "image": "00374.jpg",
+    "width": 1360,
+    "height": 800,
+    "detections": [
+      {
+        "class_id": 12,
+        "class_name": "Route prioritaire",
+        "score": 0.9123,
+        "box_xyxy": [
+          670.5,
+          561.9,
+          695.0,
+          587.3
+        ],
+        "box_yolo": [
+          0.502035,
+          0.718273,
+          0.01798,
+          0.031712
+        ]
+      },
+      {
+        "class_id": 13,
+        "class_name": "Cédez le passage",
+        "score": 0.8936,
+        "box_xyxy": [
+          998.6,
+          526.9,
+          1031.7,
+          559.7
+        ],
+        "box_yolo": [
+          0.746438,
+          0.679127,
+          0.024305,
+          0.041004
+        ]
+      }
+    ],
+    "indicateur_metier": {
+      "nb_panneaux": 2,
+      "limite_vitesse_kmh": null,
+      "alerte_stop_ou_cedez": true
+    }
+  },
+  {
+    "image": "00429.jpg",
+    "width": 1360,
+    "height": 800,
+    "detections": [],
+    "indicateur_metier": {
+      "nb_panneaux": 0,
+      "limite_vitesse_kmh": null,
+      "alerte_stop_ou_cedez": false
+    }
+  },
+  {
+    "image": "00537.jpg",
+    "width": 1360,
+    "height": 800,
+    "detections": [],
+    "indicateur_metier": {
+      "nb_panneaux": 0,
+      "limite_vitesse_kmh": null,
+      "alerte_stop_ou_cedez": false
+    }
+  },
+  {
+    "image": "00312.jpg",
+    "width": 1360,
+    "height": 800,
+    "detections": [
+      {
+        "class_id": 23,
+        "class_name": "Route glissante",
+        "score": 0.8365,
+        "box_xyxy": [
+          1224.8,
+          409.5,
+          1250.1,
+          431.5
+        ],
+        "box_yolo": [
+          0.909885,
+          0.525639,
+          0.018639,
+          0.027453
+        ]
+      },
+      {
+        "class_id": 5,
+        "class_name": "Limite 80",
+        "score": 0.5288,
+        "box_xyxy": [
+          123.1,
+          268.0,
+          226.1,
+          379.7
+        ],
+        "box_yolo": [
+          0.128396,
+          0.40483,
+          0.075709,
+          0.13966
+        ]
+      }
+    ],
+    "indicateur_metier": {
+      "nb_panneaux": 2,
+      "limite_vitesse_kmh": 80,
+      "alerte_stop_ou_cedez": false
+    }
+  },
+  {
+    "image": "00238.jpg",
+    "width": 1360,
+    "height": 800,
+    "detections": [
+      {
+        "class_id": 18,
+        "class_name": "Danger général",
+        "score": 0.9773,
+        "box_xyxy": [
+          843.0,
+          399.2,
+          880.6,
+          433.0
+        ],
+        "box_yolo": [
+          0.633655,
+          0.520133,
+          0.027675,
+          0.04229
+        ]
+      },
+      {
+        "class_id": 1,
+        "class_name": "Limite 30",
+        "score": 0.8647,
+        "box_xyxy": [
+          849.1,
+          443.4,
+          876.3,
+          469.7
+        ],
+        "box_yolo": [
+          0.634362,
+          0.570698,
+          0.020003,
+          0.032953
+        ]
+      }
+    ],
+    "indicateur_metier": {
+      "nb_panneaux": 2,
+      "limite_vitesse_kmh": 30,
+      "alerte_stop_ou_cedez": false
+    }
+  },
+  {
+    "image": "00559.jpg",
+    "width": 1360,
+    "height": 800,
+    "detections": [],
+    "indicateur_metier": {
+      "nb_panneaux": 0,
+      "limite_vitesse_kmh": null,
+      "alerte_stop_ou_cedez": false
+    }
+  },
+  {
+    "image": "00432.jpg",
+    "width": 1360,
+    "height": 800,
+    "detections": [],
+    "indicateur_metier": {
+      "nb_panneaux": 0,
+      "limite_vitesse_kmh": null,
+      "alerte_stop_ou_cedez": false
+    }
+  },
+  {
+    "image": "00286.jpg",
+    "width": 1360,
+    "height": 800,
+    "detections": [
+      {
+        "class_id": 14,
+        "class_name": "Stop",
+        "score": 0.3052,
+        "box_xyxy": [
+          1014.9,
+          358.8,
+          1044.6,
+          389.3
+        ],
+        "box_yolo": [
+          0.757156,
+          0.467556,
+          0.021846,
+          0.038015
+        ]
+      }
+    ],
+    "indicateur_metier": {
+      "nb_panneaux": 1,
+      "limite_vitesse_kmh": null,
+      "alerte_stop_ou_cedez": true
+    }
+  },
+  {
+    "image": "00426.jpg",
+    "width": 1360,
+    "height": 800,
+    "detections": [
+      {
+        "class_id": 18,
+        "class_name": "Danger général",
+        "score": 0.6122,
+        "box_xyxy": [
+          1075.0,
+          391.6,
+          1196.4,
+          502.0
+        ],
+        "box_yolo": [
+          0.835057,
+          0.558523,
+          0.08923,
+          0.137992
+        ]
+      }
+    ],
+    "indicateur_metier": {
+      "nb_panneaux": 1,
+      "limite_vitesse_kmh": null,
+      "alerte_stop_ou_cedez": false
+    }
+  },
+  {
+    "image": "00598.jpg",
+    "width": 1360,
+    "height": 800,
+    "detections": [],
+    "indicateur_metier": {
+      "nb_panneaux": 0,
+      "limite_vitesse_kmh": null,
+      "alerte_stop_ou_cedez": false
+    }
+  },
+  {
+    "image": "00361.jpg",
+    "width": 1360,
+    "height": 800,
+    "detections": [],
+    "indicateur_metier": {
+      "nb_panneaux": 0,
+      "limite_vitesse_kmh": null,
+      "alerte_stop_ou_cedez": false
+    }
+  },
+  {
+    "image": "00073.jpg",
+    "width": 1360,
+    "height": 800,
+    "detections": [
+      {
+        "class_id": 2,
+        "class_name": "Limite 50",
+        "score": 0.665,
+        "box_xyxy": [
+          727.7,
+          475.2,
+          747.0,
+          496.0
+        ],
+        "box_yolo": [
+          0.542144,
+          0.607011,
+          0.014191,
+          0.025936
+        ]
+      },
+      {
+        "class_id": 2,
+        "class_name": "Limite 50",
+        "score": 0.663,
+        "box_xyxy": [
+          727.7,
+          457.8,
+          745.5,
+          475.7
+        ],
+        "box_yolo": [
+          0.541635,
+          0.583474,
+          0.013119,
+          0.02241
+        ]
+      },
+      {
+        "class_id": 9,
+        "class_name": "Interdit de dépasser",
+        "score": 0.4869,
+        "box_xyxy": [
+          727.0,
+          477.4,
+          745.6,
+          496.2
+        ],
+        "box_yolo": [
+          0.541394,
+          0.608485,
+          0.013682,
+          0.023547
+        ]
+      },
+      {
+        "class_id": 9,
+        "class_name": "Interdit de dépasser",
+        "score": 0.3308,
+        "box_xyxy": [
+          432.6,
+          473.9,
+          451.3,
+          488.4
+        ],
+        "box_yolo": [
+          0.324944,
+          0.601488,
+          0.01376,
+          0.018104
+        ]
+      }
+    ],
+    "indicateur_metier": {
+      "nb_panneaux": 4,
+      "limite_vitesse_kmh": 50,
+      "alerte_stop_ou_cedez": false
+    }
+  },
+  {
+    "image": "00039.jpg",
+    "width": 1360,
+    "height": 800,
+    "detections": [
+      {
+        "class_id": 12,
+        "class_name": "Route prioritaire",
+        "score": 0.9646,
+        "box_xyxy": [
+          936.5,
+          170.0,
+          1022.9,
+          251.1
+        ],
+        "box_yolo": [
+          0.720351,
+          0.263226,
+          0.063504,
+          0.101329
+        ]
+      },
+      {
+        "class_id": 33,
+        "class_name": "Tourner à droite",
+        "score": 0.3958,
+        "box_xyxy": [
+          953.9,
+          251.6,
+          1017.1,
+          314.4
+        ],
+        "box_yolo": [
+          0.724613,
+          0.353732,
+          0.04644,
+          0.078552
+        ]
+      },
+      {
+        "class_id": 34,
+        "class_name": "Tourner à gauche",
+        "score": 0.3018,
+        "box_xyxy": [
+          953.8,
+          251.4,
+          1016.5,
+          314.3
+        ],
+        "box_yolo": [
+          0.724384,
+          0.353528,
+          0.046113,
+          0.078657
+        ]
+      }
+    ],
+    "indicateur_metier": {
+      "nb_panneaux": 3,
+      "limite_vitesse_kmh": null,
+      "alerte_stop_ou_cedez": false
+    }
+  },
+  {
+    "image": "00155.jpg",
+    "width": 1360,
+    "height": 800,
+    "detections": [
+      {
+        "class_id": 38,
+        "class_name": "Garder la droite",
+        "score": 0.4317,
+        "box_xyxy": [
+          425.3,
+          385.7,
+          468.1,
+          431.3
+        ],
+        "box_yolo": [
+          0.328472,
+          0.510575,
+          0.031469,
+          0.05699
+        ]
+      },
+      {
+        "class_id": 34,
+        "class_name": "Tourner à gauche",
+        "score": 0.3803,
+        "box_xyxy": [
+          425.5,
+          386.1,
+          468.1,
+          430.8
+        ],
+        "box_yolo": [
+          0.328532,
+          0.51057,
+          0.031374,
+          0.05595
+        ]
+      }
+    ],
+    "indicateur_metier": {
+      "nb_panneaux": 2,
+      "limite_vitesse_kmh": null,
+      "alerte_stop_ou_cedez": false
+    }
+  },
+  {
+    "image": "00218.jpg",
+    "width": 1360,
+    "height": 800,
+    "detections": [],
+    "indicateur_metier": {
+      "nb_panneaux": 0,
+      "limite_vitesse_kmh": null,
+      "alerte_stop_ou_cedez": false
+    }
+  },
+  {
+    "image": "00370.jpg",
+    "width": 1360,
+    "height": 800,
+    "detections": [],
+    "indicateur_metier": {
+      "nb_panneaux": 0,
+      "limite_vitesse_kmh": null,
+      "alerte_stop_ou_cedez": false
+    }
+  },
+  {
+    "image": "00210.jpg",
+    "width": 1360,
+    "height": 800,
+    "detections": [
+      {
+        "class_id": 12,
+        "class_name": "Route prioritaire",
+        "score": 0.6609,
+        "box_xyxy": [
+          1013.1,
+          387.0,
+          1041.1,
+          418.8
+        ],
+        "box_yolo": [
+          0.755202,
+          0.503579,
+          0.020596,
+          0.039767
+        ]
+      }
+    ],
+    "indicateur_metier": {
+      "nb_panneaux": 1,
+      "limite_vitesse_kmh": null,
+      "alerte_stop_ou_cedez": false
+    }
+  },
+  {
+    "image": "00235.jpg",
+    "width": 1360,
+    "height": 800,
+    "detections": [],
+    "indicateur_metier": {
+      "nb_panneaux": 0,
+      "limite_vitesse_kmh": null,
+      "alerte_stop_ou_cedez": false
+    }
+  },
+  {
+    "image": "00546.jpg",
+    "width": 1360,
+    "height": 800,
+    "detections": [],
+    "indicateur_metier": {
+      "nb_panneaux": 0,
+      "limite_vitesse_kmh": null,
+      "alerte_stop_ou_cedez": false
+    }
+  },
+  {
+    "image": "00060.jpg",
+    "width": 1360,
+    "height": 800,
+    "detections": [
+      {
+        "class_id": 2,
+        "class_name": "Limite 50",
+        "score": 0.3867,
+        "box_xyxy": [
+          818.3,
+          441.9,
+          840.0,
+          462.4
+        ],
+        "box_yolo": [
+          0.609664,
+          0.565159,
+          0.015915,
+          0.025635
+        ]
+      }
+    ],
+    "indicateur_metier": {
+      "nb_panneaux": 1,
+      "limite_vitesse_kmh": 50,
+      "alerte_stop_ou_cedez": false
+    }
+  },
+  {
+    "image": "00300.jpg",
+    "width": 1360,
+    "height": 800,
+    "detections": [
+      {
+        "class_id": 2,
+        "class_name": "Limite 50",
+        "score": 0.426,
+        "box_xyxy": [
+          778.5,
+          420.4,
+          800.9,
+          442.2
+        ],
+        "box_yolo": [
+          0.580676,
+          0.539134,
+          0.016429,
+          0.027176
+        ]
+      }
+    ],
+    "indicateur_metier": {
+      "nb_panneaux": 1,
+      "limite_vitesse_kmh": 50,
+      "alerte_stop_ou_cedez": false
+    }
+  },
+  {
+    "image": "00259.jpg",
+    "width": 1360,
+    "height": 800,
+    "detections": [
+      {
+        "class_id": 1,
+        "class_name": "Limite 30",
+        "score": 0.5143,
+        "box_xyxy": [
+          1202.6,
+          328.5,
+          1247.0,
+          372.4
+        ],
+        "box_yolo": [
+          0.900572,
+          0.438048,
+          0.032673,
+          0.054865
+        ]
+      }
+    ],
+    "indicateur_metier": {
+      "nb_panneaux": 1,
+      "limite_vitesse_kmh": 30,
+      "alerte_stop_ou_cedez": false
+    }
+  },
+  {
+    "image": "00280.jpg",
+    "width": 1360,
+    "height": 800,
+    "detections": [
+      {
+        "class_id": 12,
+        "class_name": "Route prioritaire",
+        "score": 0.9586,
+        "box_xyxy": [
+          1129.7,
+          356.4,
+          1182.0,
+          407.1
+        ],
+        "box_yolo": [
+          0.849864,
+          0.477217,
+          0.038472,
+          0.063356
+        ]
+      },
+      {
+        "class_id": 2,
+        "class_name": "Limite 50",
+        "score": 0.3378,
+        "box_xyxy": [
+          1054.1,
+          392.4,
+          1083.5,
+          421.2
+        ],
+        "box_yolo": [
+          0.785864,
+          0.508483,
+          0.021635,
+          0.03602
+        ]
+      }
+    ],
+    "indicateur_metier": {
+      "nb_panneaux": 2,
+      "limite_vitesse_kmh": 50,
+      "alerte_stop_ou_cedez": false
+    }
+  },
+  {
+    "image": "00228.jpg",
+    "width": 1360,
+    "height": 800,
+    "detections": [
+      {
+        "class_id": 1,
+        "class_name": "Limite 30",
+        "score": 0.6755,
+        "box_xyxy": [
+          938.0,
+          296.0,
+          998.3,
+          355.6
+        ],
+        "box_yolo": [
+          0.711885,
+          0.407272,
+          0.044306,
+          0.074522
+        ]
+      },
+      {
+        "class_id": 2,
+        "class_name": "Limite 50",
+        "score": 0.4197,
+        "box_xyxy": [
+          938.1,
+          296.2,
+          998.1,
+          355.6
+        ],
+        "box_yolo": [
+          0.711823,
+          0.407354,
+          0.04411,
+          0.074215
+        ]
+      }
+    ],
+    "indicateur_metier": {
+      "nb_panneaux": 2,
+      "limite_vitesse_kmh": 30,
+      "alerte_stop_ou_cedez": false
+    }
+  },
+  {
+    "image": "00011.jpg",
+    "width": 1360,
+    "height": 800,
+    "detections": [
+      {
+        "class_id": 1,
+        "class_name": "Limite 30",
+        "score": 0.4902,
+        "box_xyxy": [
+          719.9,
+          338.5,
+          769.4,
+          398.6
+        ],
+        "box_yolo": [
+          0.547528,
+          0.46068,
+          0.036403,
+          0.075218
+        ]
+      }
+    ],
+    "indicateur_metier": {
+      "nb_panneaux": 1,
+      "limite_vitesse_kmh": 30,
+      "alerte_stop_ou_cedez": false
+    }
+  },
+  {
+    "image": "00412.jpg",
+    "width": 1360,
+    "height": 800,
+    "detections": [],
+    "indicateur_metier": {
+      "nb_panneaux": 0,
+      "limite_vitesse_kmh": null,
+      "alerte_stop_ou_cedez": false
+    }
+  },
+  {
+    "image": "00083.jpg",
+    "width": 1360,
+    "height": 800,
+    "detections": [
+      {
+        "class_id": 13,
+        "class_name": "Cédez le passage",
+        "score": 0.3096,
+        "box_xyxy": [
+          1053.9,
+          208.0,
+          1152.2,
+          296.5
+        ],
+        "box_yolo": [
+          0.811046,
+          0.315326,
+          0.072302,
+          0.110549
+        ]
+      }
+    ],
+    "indicateur_metier": {
+      "nb_panneaux": 1,
+      "limite_vitesse_kmh": null,
+      "alerte_stop_ou_cedez": true
+    }
+  },
+  {
+    "image": "00090.jpg",
+    "width": 1360,
+    "height": 800,
+    "detections": [
+      {
+        "class_id": 13,
+        "class_name": "Cédez le passage",
+        "score": 0.4429,
+        "box_xyxy": [
+          965.5,
+          428.6,
+          1006.3,
+          465.9
+        ],
+        "box_yolo": [
+          0.724942,
+          0.559056,
+          0.029999,
+          0.046582
+        ]
+      }
+    ],
+    "indicateur_metier": {
+      "nb_panneaux": 1,
+      "limite_vitesse_kmh": null,
+      "alerte_stop_ou_cedez": true
+    }
+  },
+  {
+    "image": "00208.jpg",
+    "width": 1360,
+    "height": 800,
+    "detections": [],
+    "indicateur_metier": {
+      "nb_panneaux": 0,
+      "limite_vitesse_kmh": null,
+      "alerte_stop_ou_cedez": false
+    }
+  },
+  {
+    "image": "00538.jpg",
+    "width": 1360,
+    "height": 800,
+    "detections": [],
+    "indicateur_metier": {
+      "nb_panneaux": 0,
+      "limite_vitesse_kmh": null,
+      "alerte_stop_ou_cedez": false
+    }
+  },
+  {
+    "image": "00335.jpg",
+    "width": 1360,
+    "height": 800,
+    "detections": [],
+    "indicateur_metier": {
+      "nb_panneaux": 0,
+      "limite_vitesse_kmh": null,
+      "alerte_stop_ou_cedez": false
+    }
+  },
+  {
+    "image": "00079.jpg",
+    "width": 1360,
+    "height": 800,
+    "detections": [],
+    "indicateur_metier": {
+      "nb_panneaux": 0,
+      "limite_vitesse_kmh": null,
+      "alerte_stop_ou_cedez": false
+    }
+  },
+  {
+    "image": "00434.jpg",
+    "width": 1360,
+    "height": 800,
+    "detections": [
+      {
+        "class_id": 5,
+        "class_name": "Limite 80",
+        "score": 0.2534,
+        "box_xyxy": [
+          167.5,
+          193.6,
+          257.8,
+          286.9
+        ],
+        "box_yolo": [
+          0.156357,
+          0.300323,
+          0.066377,
+          0.116683
+        ]
+      }
+    ],
+    "indicateur_metier": {
+      "nb_panneaux": 1,
+      "limite_vitesse_kmh": 80,
+      "alerte_stop_ou_cedez": false
+    }
+  },
+  {
+    "image": "00140.jpg",
+    "width": 1360,
+    "height": 800,
+    "detections": [],
+    "indicateur_metier": {
+      "nb_panneaux": 0,
+      "limite_vitesse_kmh": null,
+      "alerte_stop_ou_cedez": false
+    }
+  },
+  {
+    "image": "00281.jpg",
+    "width": 1360,
+    "height": 800,
+    "detections": [],
+    "indicateur_metier": {
+      "nb_panneaux": 0,
+      "limite_vitesse_kmh": null,
+      "alerte_stop_ou_cedez": false
+    }
+  },
+  {
+    "image": "00268.jpg",
+    "width": 1360,
+    "height": 800,
+    "detections": [],
+    "indicateur_metier": {
+      "nb_panneaux": 0,
+      "limite_vitesse_kmh": null,
+      "alerte_stop_ou_cedez": false
+    }
+  },
+  {
+    "image": "00414.jpg",
+    "width": 1360,
+    "height": 800,
+    "detections": [
+      {
+        "class_id": 5,
+        "class_name": "Limite 80",
+        "score": 0.2863,
+        "box_xyxy": [
+          1033.6,
+          423.4,
+          1078.7,
+          466.4
+        ],
+        "box_yolo": [
+          0.776576,
+          0.556074,
+          0.033167,
+          0.05376
+        ]
+      }
+    ],
+    "indicateur_metier": {
+      "nb_panneaux": 1,
+      "limite_vitesse_kmh": 80,
+      "alerte_stop_ou_cedez": false
+    }
+  },
+  {
+    "image": "00199.jpg",
+    "width": 1360,
+    "height": 800,
+    "detections": [],
+    "indicateur_metier": {
+      "nb_panneaux": 0,
+      "limite_vitesse_kmh": null,
+      "alerte_stop_ou_cedez": false
+    }
+  },
+  {
+    "image": "00464.jpg",
+    "width": 1360,
+    "height": 800,
+    "detections": [],
+    "indicateur_metier": {
+      "nb_panneaux": 0,
+      "limite_vitesse_kmh": null,
+      "alerte_stop_ou_cedez": false
+    }
+  },
+  {
+    "image": "00575.jpg",
+    "width": 1360,
+    "height": 800,
+    "detections": [
+      {
+        "class_id": 38,
+        "class_name": "Garder la droite",
+        "score": 0.9881,
+        "box_xyxy": [
+          402.9,
+          474.0,
+          435.4,
+          506.5
+        ],
+        "box_yolo": [
+          0.308221,
+          0.612855,
+          0.023913,
+          0.040593
+        ]
+      }
+    ],
+    "indicateur_metier": {
+      "nb_panneaux": 1,
+      "limite_vitesse_kmh": null,
+      "alerte_stop_ou_cedez": false
+    }
+  },
+  {
+    "image": "00584.jpg",
+    "width": 1360,
+    "height": 800,
+    "detections": [],
+    "indicateur_metier": {
+      "nb_panneaux": 0,
+      "limite_vitesse_kmh": null,
+      "alerte_stop_ou_cedez": false
+    }
+  },
+  {
+    "image": "00371.jpg",
+    "width": 1360,
+    "height": 800,
+    "detections": [],
+    "indicateur_metier": {
+      "nb_panneaux": 0,
+      "limite_vitesse_kmh": null,
+      "alerte_stop_ou_cedez": false
+    }
+  },
+  {
+    "image": "00399.jpg",
+    "width": 1360,
+    "height": 800,
+    "detections": [],
+    "indicateur_metier": {
+      "nb_panneaux": 0,
+      "limite_vitesse_kmh": null,
+      "alerte_stop_ou_cedez": false
+    }
+  },
+  {
+    "image": "00340.jpg",
+    "width": 1360,
+    "height": 800,
+    "detections": [],
+    "indicateur_metier": {
+      "nb_panneaux": 0,
+      "limite_vitesse_kmh": null,
+      "alerte_stop_ou_cedez": false
+    }
+  },
+  {
+    "image": "00148.jpg",
+    "width": 1360,
+    "height": 800,
+    "detections": [],
+    "indicateur_metier": {
+      "nb_panneaux": 0,
+      "limite_vitesse_kmh": null,
+      "alerte_stop_ou_cedez": false
+    }
+  },
+  {
+    "image": "00494.jpg",
+    "width": 1360,
+    "height": 800,
+    "detections": [
+      {
+        "class_id": 1,
+        "class_name": "Limite 30",
+        "score": 0.8276,
+        "box_xyxy": [
+          1119.5,
+          302.4,
+          1210.9,
+          394.3
+        ],
+        "box_yolo": [
+          0.856776,
+          0.435455,
+          0.067186,
+          0.114855
+        ]
+      }
+    ],
+    "indicateur_metier": {
+      "nb_panneaux": 1,
+      "limite_vitesse_kmh": 30,
+      "alerte_stop_ou_cedez": false
+    }
+  },
+  {
+    "image": "00439.jpg",
+    "width": 1360,
+    "height": 800,
+    "detections": [],
+    "indicateur_metier": {
+      "nb_panneaux": 0,
+      "limite_vitesse_kmh": null,
+      "alerte_stop_ou_cedez": false
+    }
+  }
+]

@@ -1,0 +1,7 @@
+{
+  "modele": "yolov8n_gtsdb.pt",
+  "conf": 0.25,
+  "nms_iou": 0.5,
+  "imgsz": 1280,
+  "seed": 42
+}
